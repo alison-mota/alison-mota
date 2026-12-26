@@ -1,4 +1,4 @@
-![Planta de um prédio: a fundação é Engenharia Civil, cada andar é uma fase até o iFood, e o de cima, em obra, é Ciência da Computação](planta.svg)
+![Planta de um prédio: a fundação é Engenharia Civil, cada andar é uma fase até o iFood, e o de cima, em obra, é Ciência da Computação](predio.svg)
 
 **Backend no iFood Pago.** Trabalho com Kotlin, Java e Spring Boot desde 2021. Antes, quase 3 anos como Product Owner e uma passagem pela obra. Curso Ciência da Computação na Estácio.
 
