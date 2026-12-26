@@ -1,6 +1,6 @@
-![Planta de um prédio: a fundação é Engenharia Civil, e cada andar é uma fase até o iFood](planta.svg)
+![Planta de um prédio: a fundação é Engenharia Civil, cada andar é uma fase até o iFood, e o de cima, em obra, é Ciência da Computação](planta.svg)
 
-**Backend no iFood Pago.** Trabalho com Kotlin, Java e Spring Boot desde 2021. Antes, quase 3 anos como Product Owner e uma passagem pela obra.
+**Backend no iFood Pago.** Trabalho com Kotlin, Java e Spring Boot desde 2021. Antes, quase 3 anos como Product Owner e uma passagem pela obra. Curso Ciência da Computação na Estácio.
 
 [LinkedIn](https://www.linkedin.com/in/alison-alves-mota/) · [alisonalvesmota@gmail.com](mailto:alisonalvesmota@gmail.com) · [agnys.com.br](https://agnys.com.br) · [English](README.en.md)
 
@@ -30,7 +30,7 @@
 | Mar/2017 a set/2017 | NetSupport Brasil | Gestor de demandas |
 | Jul/2013 a jan/2016 | HLTS Engenharia | Apontador, depois técnico em medição |
 
-Formação: Engenharia Civil, Faculdade Pitágoras (2012 a 2016).
+Formação: Ciência da Computação, Estácio (cursando). Engenharia Civil, Faculdade Pitágoras (2012 a 2016).
 
 </details>
 

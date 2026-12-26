@@ -1,6 +1,6 @@
-![Drawing of a building: the foundation is Civil Engineering, and each floor is a stage up to iFood](planta-en.svg)
+![Drawing of a building: the foundation is Civil Engineering, each floor is a stage up to iFood, and the top one, in progress, is Computer Science](planta-en.svg)
 
-**Backend at iFood Pago.** I have worked with Kotlin, Java and Spring Boot since 2021. Before that, almost 3 years as a Product Owner and some time on construction sites.
+**Backend at iFood Pago.** I have worked with Kotlin, Java and Spring Boot since 2021. Before that, almost 3 years as a Product Owner and some time on construction sites. I am studying Computer Science at Estácio.
 
 [LinkedIn](https://www.linkedin.com/in/alison-alves-mota/) · [alisonalvesmota@gmail.com](mailto:alisonalvesmota@gmail.com) · [agnys.com.br](https://agnys.com.br) · [Português](README.md)
 
@@ -30,7 +30,7 @@
 | Mar 2017 to Sep 2017 | NetSupport Brasil | Service coordinator |
 | Jul 2013 to Jan 2016 | HLTS Engenharia | Site clerk, then measurement technician |
 
-Education: Civil Engineering, Faculdade Pitágoras (2012 to 2016).
+Education: Computer Science, Estácio (in progress). Civil Engineering, Faculdade Pitágoras (2012 to 2016).
 
 </details>
 
